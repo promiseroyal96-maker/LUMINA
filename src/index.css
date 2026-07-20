@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-sky: #87CEEB; /* Sky blue */
+  --color-brand-sky-light: #F0F8FF; /* Soft sky/alice blue for backgrounds */
+  --color-brand-sky-medium: #E0F2FE; /* Medium soft blue */
+  --color-brand-warm: #E2B38F; /* Soft terracotta / sandy warm secondary */
+  --color-brand-warm-dark: #C68B59; /* Deeper warm tone for texts */
+  --color-brand-cream: #FAF8F5; /* Warm cream neutral background */
+  --color-brand-cream-light: #FCFAF8; /* Extra light cream background */
+  --color-brand-charcoal: #2C3E50; /* Elegant soft slate for readability */
+}
+
+/* Custom scrollbars for high end feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2B38F;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C68B59;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Wellness Spa",
+  "description": "Lumina Wellness Spa is a luxury sanctuary offering modern holistic massages, advanced skincare facials, and deep body treatments designed to restore balance to mind, body, and spirit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
